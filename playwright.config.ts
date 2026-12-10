@@ -23,7 +23,17 @@ export default defineConfig({
 
   projects: [
     {
-      name: 'chrome',
+      name: 'registration',
+      testMatch: '**/parabank-register.spec.ts',
+      use: {
+        ...devices['Desktop Chrome'],
+        channel: 'chrome',
+      },
+    },
+    {
+      name: 'login',
+      testMatch: '**/parabank-login.spec.ts',
+      dependencies: ['registration'],
       use: {
         ...devices['Desktop Chrome'],
         channel: 'chrome',
