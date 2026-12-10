@@ -1,11 +1,14 @@
 
-name: Playwright Tests
+name: Playwright Automation Tests
 
 on:
   push:
     branches: [main]
+
   pull_request:
     branches: [main]
+
+  workflow_dispatch:
 
 jobs:
   test:
@@ -25,14 +28,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Google Chrome
+      - name: Install Chrome
         run: npx playwright install --with-deps chrome
 
       - name: Run Playwright tests
-        run: npx playwright test --project=chrome
-        env:
-          PARABANK_USERNAME: ${{ secrets.PARABANK_USERNAME }}
-          PARABANK_PASSWORD: ${{ secrets.PARABANK_PASSWORD }}
+        run: npx playwright test
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4
