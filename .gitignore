@@ -20,3 +20,9 @@ coverage/
 
 # IDE settings
 .idea/
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

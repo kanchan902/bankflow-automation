@@ -1,0 +1,25 @@
+{
+  "name": "bankflow-automation",
+  "version": "1.0.0",
+  "description": "BankFlow is a locally runnable digital banking application created for learning and demonstrating professional software test automation practices.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kanchan902/bankflow-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kanchan902/bankflow-automation/issues"
+  },
+  "homepage": "https://github.com/kanchan902/bankflow-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
