@@ -1,4 +1,3 @@
-
 import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
@@ -30,10 +29,21 @@ export default defineConfig({
         channel: 'chrome',
       },
     },
+
     {
       name: 'login',
       testMatch: '**/parabank-login.spec.ts',
       dependencies: ['registration'],
+      use: {
+        ...devices['Desktop Chrome'],
+        channel: 'chrome',
+      },
+    },
+
+    {
+      name: 'transfer',
+      testMatch: '**/parabank-transfer.spec.ts',
+      dependencies: ['login'],
       use: {
         ...devices['Desktop Chrome'],
         channel: 'chrome',
